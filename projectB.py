@@ -5,18 +5,7 @@ Created on Thu Dec 28 17:05:33 2017
 @author: Kei Hagiwara
 """
 
-import powersys as ps
-import time
-import random
-import numpy as np
-import pandas as pd
-import multiprocessing
-import matplotlib.pyplot as plt
-import networkx as nx
-import os
-
-def flatten(bs):
-    iset = set()
+import powersy
     for b in bs:
         iset |= set(b)
     return iset
@@ -206,3 +195,4 @@ if __name__ == '__main__':#メイン関数
     #     strs = '%s,%s\n' % (w[0], w[1])
     #     f.write(strs)
     # f.close()
+
